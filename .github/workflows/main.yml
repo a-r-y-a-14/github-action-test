@@ -1,0 +1,15 @@
+name: My First Action
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 25f1002209@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
+
+      - name: Show Date
+        run: date
